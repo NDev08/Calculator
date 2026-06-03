@@ -1,7 +1,7 @@
 from MathEvalLib_NDev08 import MathEvalLib as Eval
 
 
-class TeminalCal:
+class TerminalCal:
     def __init__(self):
         self.eval = Eval()
 
